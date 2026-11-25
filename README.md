@@ -30,9 +30,9 @@ Point it at a GitHub repo and ask why any code was written. Answers stream in, c
 
 `Python` `FastAPI` `PostgreSQL` `Pinecone` `React` `Docker` `GitHub Actions`
 
-[Live demo](https://code-archaeologist-a9ms.onrender.com/) · [Source code](https://github.com/RishabhPR77/code-archaeology-rag)
+[Live demo](https://code-archaeologist-a9ms.onrender.com/) · [Backup demo (Azure)](https://codearch.20-2-69-168.sslip.io/) · [Source code](https://github.com/RishabhPR77/code-archaeology-rag)
 
-<sub>The live demo needs no sign-up. It's on free hosting, so the first visit can take about a minute to wake up.</sub>
+<sub>The demo needs no sign-up. The main one is on Render's free tier, so if it's slow or paused, use the Azure backup.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://tejaskrit-rishabh.koreacentral.cloudapp.azure.com/"><img src="assets/tejaskrit.webp" alt="Tejaskrit landing page" /></a>
