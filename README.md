@@ -35,7 +35,7 @@ Point it at a GitHub repo and ask why any code was written. Answers stream in, c
 <sub>The demo needs no sign-up. The main one is on Render's free tier, so if it's slow or paused, use the Azure backup.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://tejaskrit-rishabh.koreacentral.cloudapp.azure.com/"><img src="assets/tejaskrit.webp" alt="Tejaskrit landing page" /></a>
+<a href="https://tejaskrit-interview.app/"><img src="assets/tejaskrit.webp" alt="Tejaskrit landing page" /></a>
 
 ### Tejaskrit
 
@@ -49,7 +49,7 @@ Paste a job description and your resume, then answer on camera. It follows up wh
 
 `Python` `FastAPI` `PostgreSQL` `MediaPipe` `React` `Docker`
 
-[Live demo](https://tejaskrit-rishabh.koreacentral.cloudapp.azure.com/) · [Source code](https://github.com/RishabhPR77/ai-interview)
+[Live demo](https://tejaskrit-interview.app/) · [Source code](https://github.com/RishabhPR77/ai-interview)
 </td>
 </tr>
 <tr>
