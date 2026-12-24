@@ -105,7 +105,7 @@ Finds the households about to stop shopping across 2.5M+ transactions and puts a
 
 ```text
 * Oct 2026  (HEAD) SDE Intern at MSG91 (Walkover): shipping M91 alerting
-* Aug 2026  AI Engineer Intern at CogKnowEdge: built 7+ RAG systems
+* Aug 2026  AI Engineer Intern at CogKnowEdge: agent harness + 7+ RAG systems
 * Jan 2026  Research Assistant at MITS: SponsorWise ML pipeline, R² = 0.922
 ```
 
@@ -113,7 +113,11 @@ Finds the households about to stop shopping across 2.5M+ transactions and puts a
 
 [![Tech stack](https://skillicons.dev/icons?i=py,ts,js,java,cpp,fastapi,nodejs,express,react,postgres,mongodb,sqlite,docker,githubactions,azure,gcp,git,github&perline=9)](https://skillicons.dev)
 
-**AI and LLMs:** LangChain, LangGraph, RAG, Pinecone, Qdrant, Neo4j, OpenAI / Claude / Gemini APIs
+**AI agents and LLMs:** agent harness, tool calling, guardrails, evals, RAG, LangChain, LangGraph, OpenAI / Claude / Gemini APIs
+
+**Vector and graph stores:** Pinecone, Qdrant, Neo4j, MongoDB Atlas Vector Search
+
+**Monitoring and ops:** Prometheus, Grafana, Kubernetes (basics)
 
 **ML and data:** Scikit-learn, XGBoost, Pandas, NumPy, OpenCV, MediaPipe, librosa, Whisper
 
