@@ -2,7 +2,7 @@
 
 **I build software that has to survive real users.**
 
-Right now that's M91 at MSG91 (Walkover), an alerting platform with one job: keep escalating through push, SMS and voice calls until a human answers. Outside work I run two AI products of my own, on servers small enough to keep me honest.
+Right now that's at MSG91 (Walkover), on two products: GTWY, a platform for building AI agents and calling them through an API, and M91, an alerting platform with one job: keep escalating through push, SMS and voice calls until a human answers. Outside work I run two AI products of my own, on servers small enough to keep me honest.
 
 Final-year IT student at MITS Gwalior (CGPA 8.12, graduating May 2027). Open to SDE and AI engineering roles.
 
@@ -104,18 +104,18 @@ Finds the households about to stop shopping across 2.5M+ transactions and puts a
 ## Experience
 
 ```text
-* Oct 2026  (HEAD) SDE Intern at MSG91 (Walkover): shipping M91 alerting
+* Oct 2026  (HEAD) SDE Intern at MSG91 (Walkover): GTWY AI agents + M91 alerting
 * Aug 2026  AI Engineer Intern at CogKnowEdge: agent harness + 7+ RAG systems
 * Jan 2026  Research Assistant at MITS: SponsorWise ML pipeline, R² = 0.922
 ```
 
 ## Toolbox
 
-[![Tech stack](https://skillicons.dev/icons?i=py,ts,js,java,cpp,fastapi,nodejs,express,react,postgres,mongodb,sqlite,docker,githubactions,azure,gcp,git,github&perline=9)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=py,ts,js,java,cpp,fastapi,nodejs,express,react,postgres,mongodb,redis,sqlite,docker,githubactions,azure,gcp,git,github&perline=9)](https://skillicons.dev)
 
 **AI agents and LLMs:** agent harness, tool calling, guardrails, evals, RAG, LangChain, LangGraph, OpenAI / Claude / Gemini APIs
 
-**Vector and graph stores:** Pinecone, Qdrant, Neo4j, MongoDB Atlas Vector Search
+**Vector, graph and cache stores:** Pinecone, Qdrant, Neo4j, MongoDB Atlas Vector Search, Redis
 
 **Monitoring and ops:** Prometheus, Grafana, Kubernetes (basics)
 
